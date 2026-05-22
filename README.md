@@ -2,7 +2,7 @@
 
 OptiMOF - Metal organic framework screening & optimization powered by deep learning.
 
-Don't forget to run `task select-data` before running any other tasks.
+The full application is now open-source and available at [snurr-group](https://github.com/snurr-group/optimof).
 
 ## Overview
 
